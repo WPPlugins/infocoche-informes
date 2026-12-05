@@ -1,0 +1,168 @@
+/* Info Coche — Informes DGT. Scoped to .ic-card so it doesn't leak into themes.
+   Inherits the theme's font; the accent comes from --ic-color (settings/shortcode). */
+.ic-card {
+	--ic-color: #007a6a;
+	--ic-ink: #17202a;
+	--ic-muted: #5b6673;
+	--ic-line: #d5dbe1;
+	--ic-plate-blue: #003399;
+	box-sizing: border-box;
+	max-width: 460px;
+	margin: 1.5em auto;
+	padding: 24px;
+	background: #fff;
+	color: var(--ic-ink);
+	border: 1px solid var(--ic-line);
+	border-radius: 12px;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 6px 20px rgba(16, 24, 40, .06);
+	font-size: 16px;
+	line-height: 1.45;
+	text-align: left;
+}
+.ic-card *, .ic-card *::before, .ic-card *::after { box-sizing: border-box; }
+.ic-card .ic-title { margin: 0 0 6px; font-size: 1.25em; line-height: 1.25; color: var(--ic-ink); }
+.ic-card .ic-intro { margin: 0 0 18px; color: var(--ic-muted); font-size: .95em; }
+.ic-card .ic-label { display: block; margin: 0 0 6px; font-size: .85em; font-weight: 600; color: var(--ic-ink); }
+.ic-card .ic-label input { margin-top: 6px; font-weight: 400; }
+
+/* Spanish plate: blue EU band + white plate with a black border. */
+.ic-card .ic-plate-wrap {
+	display: flex;
+	align-items: stretch;
+	height: 58px;
+	margin: 0 0 16px;
+	border: 2px solid #1b1b1b;
+	border-radius: 7px;
+	overflow: hidden;
+	background: #fff;
+}
+.ic-card .ic-plate-wrap:focus-within { box-shadow: 0 0 0 3px color-mix(in srgb, var(--ic-color) 35%, transparent); }
+.ic-card .ic-plate-eu {
+	flex: 0 0 34px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-end;
+	padding-bottom: 6px;
+	background: var(--ic-plate-blue);
+	color: #fff;
+	font: 700 15px/1 Arial, Helvetica, sans-serif;
+}
+.ic-card .ic-plate-stars {
+	width: 18px;
+	height: 18px;
+	margin-bottom: auto;
+	margin-top: 7px;
+	border-radius: 50%;
+	border: 2px dotted #ffcc00;
+}
+.ic-card .ic-plate {
+	flex: 1;
+	min-width: 0;
+	border: 0;
+	outline: 0;
+	padding: 0 14px;
+	background: transparent;
+	color: #111;
+	font: 700 28px/1 "DIN Alternate", "Arial Narrow", Arial, Helvetica, sans-serif;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	text-align: center;
+}
+.ic-card .ic-plate::placeholder { color: #c3c9cf; }
+
+.ic-card input[type=email], .ic-card input[type=tel], .ic-card .ic-label input[type=text] {
+	display: block;
+	width: 100%;
+	height: 46px;
+	margin: 6px 0 14px;
+	padding: 0 12px;
+	border: 1px solid var(--ic-line);
+	border-radius: 8px;
+	background: #fff;
+	color: var(--ic-ink);
+	font: inherit;
+}
+.ic-card input[type=email]:focus, .ic-card input[type=tel]:focus, .ic-card .ic-label input[type=text]:focus { outline: 0; border-color: var(--ic-color); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ic-color) 25%, transparent); }
+
+.ic-card .ic-check { display: flex; gap: 8px; align-items: flex-start; margin: 0 0 14px; font-size: .88em; color: var(--ic-muted); }
+.ic-card .ic-check input { margin-top: 3px; accent-color: var(--ic-color); }
+.ic-card .ic-check a { color: var(--ic-color); }
+
+.ic-card .ic-submit {
+	display: block;
+	width: 100%;
+	min-height: 50px;
+	padding: 12px 18px;
+	border: 0;
+	border-radius: 8px;
+	background: var(--ic-color);
+	color: #fff;
+	font: inherit;
+	font-weight: 700;
+	font-size: 1.02em;
+	cursor: pointer;
+	transition: filter .15s ease, transform .05s ease;
+}
+.ic-card .ic-submit:hover { filter: brightness(1.08); }
+.ic-card .ic-submit:active { transform: translateY(1px); }
+.ic-card .ic-submit:disabled { opacity: .65; cursor: progress; }
+
+.ic-card .ic-fineprint { margin: 10px 0 0; font-size: .8em; color: var(--ic-muted); text-align: center; }
+.ic-card .ic-notice { margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: #f3f5f7; font-size: .9em; }
+
+.ic-card .ic-result:empty { display: none; }
+.ic-card .ic-result { margin: 14px 0 0; padding: 12px 14px; border-radius: 8px; font-size: .93em; }
+.ic-card .ic-result.ic-info { background: #f3f5f7; color: var(--ic-muted); }
+.ic-card .ic-result.ic-ok { background: color-mix(in srgb, var(--ic-color) 10%, #fff); color: var(--ic-ink); border: 1px solid color-mix(in srgb, var(--ic-color) 35%, #fff); }
+.ic-card .ic-result.ic-err { background: #fdf0ef; color: #8a1c13; border: 1px solid #f3c9c4; }
+.ic-card .ic-download {
+	display: inline-block;
+	margin-top: 10px;
+	padding: 9px 14px;
+	border-radius: 7px;
+	background: var(--ic-color);
+	color: #fff !important;
+	font-weight: 700;
+	text-decoration: none !important;
+}
+
+.ic-card .ic-price { display: flex; align-items: baseline; gap: 8px; margin: 4px 0 12px; padding-top: 12px; border-top: 1px dashed var(--ic-line); }
+.ic-card .ic-price span { color: var(--ic-muted); font-size: .9em; }
+.ic-card .ic-price strong { margin-left: auto; font-size: 1.35em; color: var(--ic-ink); }
+.ic-card .ic-price small { color: var(--ic-muted); font-size: .78em; }
+.ic-card .ic-result-title { display: block; margin-bottom: 4px; font-size: 1.08em; }
+
+/* Return-from-payment panel. */
+.ic-card.ic-return { text-align: center; }
+.ic-card.ic-return .ic-result { text-align: left; }
+.ic-card .ic-spinner {
+	width: 34px;
+	height: 34px;
+	margin: 6px auto 4px;
+	border: 3px solid #e3e8ee;
+	border-top-color: var(--ic-color);
+	border-radius: 50%;
+	animation: ic-spin .8s linear infinite;
+}
+.ic-card.ic-done .ic-spinner { display: none; }
+.ic-card.ic-busy .ic-submit { position: relative; }
+@keyframes ic-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .ic-card .ic-spinner { animation-duration: 2s; } }
+@media (max-width: 480px) { .ic-card { padding: 18px; border-radius: 10px; } .ic-card .ic-plate { font-size: 24px; } }
+
+.ic-card .ic-optional { font-weight: 400; color: var(--ic-muted); }
+
+.ic-card .ic-price-lines { display: grid; gap: 4px; margin: 4px 0 0; padding-top: 12px; border-top: 1px dashed var(--ic-line); font-size: .9em; color: var(--ic-muted); }
+.ic-card .ic-price-lines div { display: flex; justify-content: space-between; }
+.ic-card .ic-price-lines + .ic-price { border-top: 0; padding-top: 6px; }
+
+/* Button text colour, extra fields, invoice data */
+.ic-card .ic-submit { color: var(--ic-btn-text, #fff); }
+.ic-card .ic-billing { margin: 0 0 14px; padding: 14px; border: 1px solid var(--ic-line); border-radius: 10px; background: #fafbfc; }
+.ic-card .ic-billing[hidden] { display: none; }
+.ic-card .ic-billing legend { padding: 0 6px; font-size: .85em; font-weight: 700; }
+.ic-card .ic-billing .ic-label:last-child { margin-bottom: 0; }
+.ic-card .ic-row { display: grid; grid-template-columns: 1fr 1.6fr; gap: 10px; }
+
+.ic-card .ic-testnote { margin: -8px 0 14px; padding: 8px 10px; border-radius: 8px; background: #FDF0D9; color: #6e4400; font-size: .82em; }

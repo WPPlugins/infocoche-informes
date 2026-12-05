@@ -1,0 +1,2405 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Info Coche Informes DGT\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d credits · %2$s"
+msgstr "%1$d créditos · %2$s"
+
+msgid "%1$d of %2$d"
+msgstr "%1$d de %2$d"
+
+msgid "%1$d–%2$d of %3$d"
+msgstr "%1$d–%2$d de %3$d"
+
+msgid "%1$s %% vs %2$s"
+msgstr "%1$s %% que %2$s"
+
+msgid "%1$s collected by card in %2$d payments."
+msgstr "%1$s cobrados con tarjeta en %2$d pagos."
+
+msgid "%d %% arrive outside office hours (7 pm to 9 am)."
+msgstr "El %d %% llega fuera del horario de oficina (de 19 a 9 h)."
+
+msgid "%d times"
+msgstr "%d veces"
+
+msgid "%s ago"
+msgstr "hace %s"
+
+msgid "%s collected by card"
+msgstr "%s cobrados con tarjeta"
+
+msgid "%s s"
+msgstr "%s s"
+
+msgid "%s service"
+msgstr "Servicio %s"
+
+msgid "%s · DGT reports"
+msgstr "%s · Informes DGT"
+
+msgid "(optional)"
+msgstr "(opcional)"
+
+msgid "0 to 7 h"
+msgstr "0 a 7 h"
+
+msgid "1 credit = 1 report, DGT fee included."
+msgstr "1 crédito = 1 informe, con la tasa DGT incluida."
+
+msgid "12 months"
+msgstr "12 meses"
+
+msgid "14 to 20 h"
+msgstr "14 a 20 h"
+
+msgid "20 to 24 h"
+msgstr "20 a 24 h"
+
+msgid "30 days"
+msgstr "30 días"
+
+msgid "7 days"
+msgstr "7 días"
+
+msgid "7 to 14 h"
+msgstr "7 a 14 h"
+
+msgid "A form on your site: they enter the plate, pay and get it by email with your brand."
+msgstr "Un formulario en tu web: ponen la matrícula, pagan y les llega a su email con tu marca."
+
+msgid "API key"
+msgstr "API key"
+
+msgid "Abandoned payments"
+msgstr "Pagos que se quedan a medias"
+
+msgid "Accepted by %s"
+msgstr "Aceptado por %s"
+
+msgid "Accepted the terms of sale"
+msgstr "Aceptó las condiciones de compra"
+
+msgid "Account"
+msgstr "Cuenta"
+
+msgid "Add a person"
+msgstr "Añadir una persona"
+
+msgid "Add note"
+msgstr "Añadir nota"
+
+msgid "Address"
+msgstr "Dirección"
+
+msgid "Administrators"
+msgstr "Administradores"
+
+msgid "Advanced"
+msgstr "Avanzado"
+
+msgid "Alerts"
+msgstr "Avisos"
+
+msgid "Alerts saved. We'll write to those addresses."
+msgstr "Avisos guardados. Te escribiremos a esas direcciones."
+
+msgid "All"
+msgstr "Todas"
+
+msgid "All good"
+msgstr "Todo en orden"
+
+msgid "All set"
+msgstr "Todo listo"
+
+msgid "Almost always the full address."
+msgstr "Casi siempre, la dirección completa."
+
+msgid "Already ordered in 24 h: no charge"
+msgstr "Ya pedido en 24 h: sin coste"
+
+msgid "Already paid %s: retry it or refund them in Stripe."
+msgstr "Ya ha pagado %s: reinténtalo o devuélvele el pago en Stripe."
+
+msgid "Always"
+msgstr "Siempre"
+
+msgid "Amount"
+msgstr "Importe"
+
+msgid "Amount: %s"
+msgstr "Importe: %s"
+
+msgid "An email to %s with the customer, whether they paid, the reason and a link to the request to retry it. It also shows in Home and Requests, and on Telegram if you turn it on below."
+msgstr "Un email a %s con el cliente, si ya pagó, el motivo y un enlace a la petición para reintentarla. También aparece en Inicio y en Peticiones, y en Telegram si lo activas abajo."
+
+msgid "Any source"
+msgstr "Todos"
+
+msgid "As in the settings"
+msgstr "Como en los ajustes"
+
+msgid "Ask for an account"
+msgstr "Pedir cuenta"
+
+msgid "Ask for one at infocoche.net/plugin/ and we'll activate it the same day."
+msgstr "Pídela en infocoche.net/plugin/ y te la activamos el mismo día."
+
+msgid "Ask for the report"
+msgstr "Solicitar informe"
+
+msgid "Ask whoever manages the site."
+msgstr "Pídeselo a quien administra la web."
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Awaiting payment"
+msgstr "Esperando pago"
+
+msgid "Back"
+msgstr "Atrás"
+
+msgid "Balance"
+msgstr "Saldo"
+
+msgid "Balance alerts"
+msgstr "Avisos de saldo"
+
+msgid "Batch"
+msgstr "Lote"
+
+msgid "Batches"
+msgstr "Lotes"
+
+msgid "Before buying a used car, check its official history. Enter the plate and get the DGT report in your email in a few minutes."
+msgstr "Antes de comprar un coche de segunda mano, comprueba su historial oficial. Escribe la matrícula y recibe el informe de la DGT en tu email en unos minutos."
+
+msgid "Being generated now"
+msgstr "Generándose ahora"
+
+msgid "Best horizontal with a transparent background."
+msgstr "Mejor horizontal y con fondo transparente."
+
+msgid "Billing details"
+msgstr "Datos de la factura"
+
+msgid "Bot token"
+msgstr "Token del bot"
+
+msgid "Brand"
+msgstr "Marca"
+
+msgid "Button"
+msgstr "Botón"
+
+msgid "Button colour"
+msgstr "Color del botón"
+
+msgid "Button text"
+msgstr "Texto del botón"
+
+msgid "Button text colour"
+msgstr "Color del texto del botón"
+
+msgid "Buttons colour"
+msgstr "Color de los botones"
+
+msgid "By card on your site"
+msgstr "Con tarjeta en tu web"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Card payments (Stripe and price) still need setting up in Info Coche › Sell on your site. Only you see this notice."
+msgstr "Falta configurar el cobro con tarjeta (Stripe y precio) en Info Coche › Venta en tu web. Este aviso solo lo ves tú."
+
+msgid "Card payments enabled."
+msgstr "Cobro con tarjeta activado."
+
+msgid "Change the status by hand"
+msgstr "Cambiar el estado a mano"
+
+msgid "Changes saved."
+msgstr "Cambios guardados."
+
+msgid "Charging for real"
+msgstr "Cobrando de verdad"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "Check"
+msgstr "Comprobar"
+
+msgid "Check and save"
+msgstr "Comprobar y guardar"
+
+msgid "Check now"
+msgstr "Comprobar ahora"
+
+msgid "Check payment"
+msgstr "Comprobar pago"
+
+msgid "Check the connection"
+msgstr "Comprobar la conexión"
+
+msgid "Check the emails."
+msgstr "Revisa los emails."
+
+msgid "Check your email"
+msgstr "Comprueba tu correo"
+
+msgid "Checked"
+msgstr "Comprobado"
+
+msgid "Checking the payment…"
+msgstr "Comprobando el pago…"
+
+msgid "Choose logo"
+msgstr "Elegir logo"
+
+msgid "Choose the new status."
+msgstr "Elige el nuevo estado."
+
+msgid "Choose your provider and send yourself a test."
+msgstr "Elige tu proveedor y envíate una prueba."
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Cloudflare or a proxy in front of your site"
+msgstr "Cloudflare o proxy delante de tu web"
+
+msgid "Collected by card"
+msgstr "Cobrado con tarjeta"
+
+msgid "Colour"
+msgstr "Color"
+
+msgid "Company name or full name"
+msgstr "Razón social o nombre"
+
+msgid "Company name, address, phone…"
+msgstr "Razón social, dirección, teléfono…"
+
+msgid "Company name, tax ID and address. «Optional» shows «I want an invoice»."
+msgstr "Razón social, NIF y dirección. «Opcional» muestra «Quiero factura»."
+
+msgid "Complete the invoice details."
+msgstr "Completa los datos de la factura."
+
+msgid "Completed"
+msgstr "Entregadas"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Connect a test account (sample reports)"
+msgstr "Conectar una cuenta de pruebas (informes de ejemplo)"
+
+msgid "Connect live key"
+msgstr "Conectar clave real"
+
+msgid "Connect my Info Coche account"
+msgstr "Conectar con mi cuenta de Info Coche"
+
+msgid "Connect with Stripe"
+msgstr "Conectar con Stripe"
+
+msgid "Connect your Info Coche account"
+msgstr "Conecta tu cuenta de Info Coche"
+
+msgid "Connect your Info Coche account first."
+msgstr "Primero conecta tu cuenta de Info Coche."
+
+msgid "Connect your account first."
+msgstr "Conecta primero tu cuenta."
+
+msgid "Connected on"
+msgstr "Conectada el"
+
+msgid "Connected to %s."
+msgstr "Conectado a %s."
+
+msgid "Connected to the account %s."
+msgstr "Conectado con la cuenta %s."
+
+msgid "Connected · %s"
+msgstr "Conectado · %s"
+
+msgid "Connected."
+msgstr "Conectado."
+
+msgid "Connected. You can close this window."
+msgstr "Conectado. Ya puedes cerrar esta ventana."
+
+msgid "Connecting your site"
+msgstr "Conectando tu web"
+
+msgid "Connection"
+msgstr "Conecta"
+
+msgid "Continue setup"
+msgstr "Seguir configurando"
+
+msgid "Convert base64 to PDF"
+msgstr "Convertir base64 a PDF"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copy of the PDFs on your site"
+msgstr "Copia de los PDF en tu web"
+
+msgid "Copy the «Secret key». To test, the test one (sk_test_…)."
+msgstr "Copia la «Clave secreta». Para probar, la de pruebas (sk_test_…)."
+
+msgid "Could not be generated"
+msgstr "No se pudo generar"
+
+msgid "Could not check with Stripe: %s"
+msgstr "No se pudo comprobar con Stripe: %s"
+
+msgid "Could not generate the report %s"
+msgstr "No se pudo generar el informe %s"
+
+msgid "Could not send it. Download it and send it to info@infocoche.net."
+msgstr "No se pudo enviar. Descárgalo y mándalo a info@infocoche.net."
+
+msgid "Could not send: %s"
+msgstr "No se pudo enviar: %s"
+
+msgid "Create a draft sample page and see how it looks."
+msgstr "Crea una página de muestra en borrador y mira cómo queda."
+
+msgid "Create sample page"
+msgstr "Crear página de muestra"
+
+msgid "Credit usage, invoices and balance alerts, in your infocoche.net account."
+msgstr "Consumo de créditos, facturas y avisos de saldo, en tu cuenta de infocoche.net."
+
+msgid "Credits"
+msgstr "Créditos"
+
+msgid "Customer"
+msgstr "Cliente"
+
+msgid "Customer email"
+msgstr "Email del cliente"
+
+msgid "Customer name"
+msgstr "Nombre del cliente"
+
+msgid "Customer: %s"
+msgstr "Cliente: %s"
+
+msgid "Customers who went to pay and didn't come back. If they paid, the report goes out when you check."
+msgstr "Clientes que fueron a pagar y no volvieron. Si pagaron, el informe sale al comprobarlo."
+
+msgid "DGT down"
+msgstr "DGT sin servicio"
+
+msgid "DGT fee"
+msgstr "Tasa DGT"
+
+msgid "DGT fee (no VAT)"
+msgstr "Tasa DGT (sin IVA)"
+
+msgid "DGT report"
+msgstr "Informe DGT"
+
+msgid "DGT report %s"
+msgstr "Informe DGT %s"
+
+msgid "DGT report for %s"
+msgstr "Informe DGT de %s"
+
+msgid "DGT reports"
+msgstr "Informes DGT"
+
+msgid "DGT service"
+msgstr "Servicio de la DGT"
+
+msgid "DNI or NIE (ID number)"
+msgstr "DNI o NIE"
+
+msgid "Data you ask for"
+msgstr "Datos que pides"
+
+msgid "Data you ask your customer for"
+msgstr "Datos que pides a tu cliente"
+
+msgid "Date"
+msgstr "Fecha"
+
+msgid "Days"
+msgstr "Días"
+
+msgid "Days must be between 1 and 90."
+msgstr "Los días tienen que estar entre 1 y 90."
+
+msgid "Delete after"
+msgstr "Borrar a los"
+
+msgid "Delete log"
+msgstr "Borrar registro"
+
+msgid "Delete the log?"
+msgstr "¿Borrar el registro?"
+
+msgid "Delivered"
+msgstr "Entregado"
+
+msgid "Delivered to the mail server"
+msgstr "Entregado al servidor de correo"
+
+msgid "Desktop"
+msgstr "Ordenador"
+
+msgid "Developers › API keys"
+msgstr "Desarrolladores › Claves de API"
+
+msgid "Diagnostics sent from the dashboard"
+msgstr "Diagnóstico enviado desde el panel"
+
+msgid "Diagnostics sent. We have it; if you write to us, tell us what happened."
+msgstr "Diagnóstico enviado. Ya lo tenemos; si nos escribes, cuéntanos qué pasó."
+
+msgid "Different customers"
+msgstr "Clientes distintos"
+
+msgid "Disconnect"
+msgstr "Desconectar"
+
+msgid "Disconnect Stripe? The form will stop taking card payments and switch to «They pay you»."
+msgstr "¿Desconectar Stripe? El formulario dejará de cobrar con tarjeta y pasará a «Te pagan a ti»."
+
+msgid "Disconnect this site from Info Coche? It won't be able to request reports until you connect it again."
+msgstr "¿Desconectar esta web de Info Coche? Dejará de poder pedir informes hasta que la vuelvas a conectar."
+
+msgid "Disconnected. We've revoked this site's key in your Info Coche account."
+msgstr "Desconectado. Hemos anulado la clave de esta web en tu cuenta de Info Coche."
+
+msgid "Do I need to own the car?"
+msgstr "¿Necesito ser el dueño del coche?"
+
+msgid "Don't ask"
+msgstr "No pedir"
+
+msgid "Done"
+msgstr "Listo"
+
+msgid "Done. %s has it in their inbox."
+msgstr "Listo. %s lo tiene en su correo."
+
+msgid "Done. You can download it now."
+msgstr "Listo. Ya puedes descargarlo."
+
+msgid "Down"
+msgstr "Sin servicio"
+
+msgid "Download PDF"
+msgstr "Descargar PDF"
+
+msgid "Download it"
+msgstr "Descargarlo"
+
+msgid "Download it now: the link is valid for %d days."
+msgstr "Descárgalo ahora: el enlace vale %d días."
+
+msgid "Download report (PDF)"
+msgstr "Descargar informe (PDF)"
+
+msgid "Download the report"
+msgstr "Descargar el informe"
+
+msgid "Downloaded by the customer"
+msgstr "Descargado por el cliente"
+
+msgid "Draft sample page created. %1$s · %2$s"
+msgstr "Página de muestra creada en borrador. %1$s · %2$s"
+
+msgid "Each person signs in with their WordPress user. They'll be able to request reports and see requests and statistics; in Settings › Team you can fine-tune what each role does."
+msgstr "Cada uno entra con su usuario de WordPress. Podrán pedir informes, ver las peticiones y las estadísticas; en Ajustes › Equipo puedes afinar qué hace cada rol."
+
+msgid "Each person signs in with their own WordPress user. Tick what they can do by role. The reports they request use your account's credits."
+msgstr "Cada persona entra con su usuario de WordPress. Marca lo que puede hacer según su rol. Los informes que pidan gastan créditos de tu cuenta."
+
+msgid "Each plate with its status, as they arrive."
+msgstr "Cada matrícula con su estado, a medida que llegan."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Edit and publish"
+msgstr "Editar y publicar"
+
+msgid "Elementor, Divi or others"
+msgstr "Elementor, Divi u otros"
+
+msgid "Email (optional)"
+msgstr "Email (opcional)"
+
+msgid "Email preview"
+msgstr "Vista previa del email"
+
+msgid "Email sent"
+msgstr "Email enviado"
+
+msgid "Email to receive the report"
+msgstr "Email donde recibirás el informe"
+
+msgid "Email, name or plate"
+msgstr "Email, nombre o matrícula"
+
+msgid "Emails"
+msgstr "Emails"
+
+msgid "Emails are going out fine."
+msgstr "Los emails salen bien."
+
+msgid "Emails are not going out"
+msgstr "Los emails no están saliendo"
+
+msgid "Emails are sent from"
+msgstr "Los emails salen desde"
+
+msgid "Empty: «Pay €14.97 and get the report» or whatever applies."
+msgstr "Vacío: «Pagar 14,97 € y recibir el informe» o el que toque."
+
+msgid "Encryption"
+msgstr "Cifrado"
+
+msgid "Enter a contact phone number."
+msgstr "Escribe un teléfono de contacto."
+
+msgid "Enter a valid email for the test."
+msgstr "Escribe un email válido para la prueba."
+
+msgid "Enter a valid email to send you the report."
+msgstr "Escribe un email válido para enviarte el informe."
+
+msgid "Enter a valid plate."
+msgstr "Escribe una matrícula válida."
+
+msgid "Enter at least one email to receive the alerts."
+msgstr "Pon al menos un email para recibir los avisos."
+
+msgid "Enter your full name."
+msgstr "Escribe tu nombre y apellidos."
+
+msgid "Environment"
+msgstr "Entorno"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Error %1$d: %2$s"
+msgstr "Error %1$d: %2$s"
+
+msgid "Errors"
+msgstr "Errores"
+
+msgid "Exit"
+msgstr "Salir"
+
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+msgid "Fee, service and VAT separately"
+msgstr "Tasa, servicio e IVA por separado"
+
+msgid "Fee, service and VAT separately, and the total"
+msgstr "Tasa, servicio e IVA por separado, y el total"
+
+msgid "Fill in with the settings of:"
+msgstr "Rellenar con los datos de:"
+
+msgid "Filter"
+msgstr "Filtrar"
+
+msgid "Filters and actions to plug in your own logic (another gateway, a CRM, WooCommerce):"
+msgstr "Filtros y acciones para conectar tu propia lógica (otra pasarela, un CRM, WooCommerce):"
+
+msgid "Finish"
+msgstr "Terminar"
+
+msgid "Finish setting up the plugin"
+msgstr "Termina de configurar el plugin"
+
+msgid "Five steps, and most are already filled in."
+msgstr "Son cinco pasos y la mayoría ya vienen rellenos."
+
+msgid "Fix it"
+msgstr "Arreglarlo"
+
+msgid "Footer"
+msgstr "Pie"
+
+msgid "For customers who come to the office or write to you. One by one or many at once."
+msgstr "Para el cliente que viene a la oficina o te escribe. Uno a uno o muchos de golpe."
+
+msgid "For customers who come to the office or write to you. Uses 1 credit; repeating a plate within 24 hours doesn't use another."
+msgstr "Para el cliente que viene a la oficina o te escribe. Gasta 1 crédito; si repites matrícula en 24 horas, no gasta otro."
+
+msgid "For developers"
+msgstr "Para desarrolladores"
+
+msgid "For each report sold on my site"
+msgstr "Por cada informe vendido en mi web"
+
+msgid "Form preview"
+msgstr "Vista previa del formulario"
+
+msgid "Form texts"
+msgstr "Textos del formulario"
+
+msgid "Form to sell DGT vehicle reports by plate."
+msgstr "Formulario para vender informes DGT por matrícula."
+
+msgid "Free for your registered users"
+msgstr "Gratis para tus usuarios registrados"
+
+msgid "Frequently asked questions"
+msgstr "Preguntas frecuentes"
+
+msgid "Full name"
+msgstr "Nombre y apellidos"
+
+msgid "Generate and send %d reports? Each report uses one credit."
+msgstr "¿Generar y enviar %d informes? Gasta un crédito por informe."
+
+msgid "Generate and send · 1 credit"
+msgstr "Generar y enviar · 1 crédito"
+
+msgid "Generating"
+msgstr "Generando"
+
+msgid "Generating the report…"
+msgstr "Generando el informe…"
+
+msgid "Get report"
+msgstr "Obtener informe"
+
+msgid "Go to Emails"
+msgstr "Ir a Emails"
+
+msgid "Go to Home"
+msgstr "Ir al inicio"
+
+msgid "Good candidates for a volume price."
+msgstr "Buenos candidatos para ofrecerles un precio por volumen."
+
+msgid "Help"
+msgstr "Ayuda"
+
+msgid "Holders and number of owners"
+msgstr "Titulares y número de propietarios"
+
+msgid "Home"
+msgstr "Inicio"
+
+msgid "How do your customers pay?"
+msgstr "¿Cómo te pagan tus clientes?"
+
+msgid "How it looks in the email"
+msgstr "Así sale en el email"
+
+msgid "How it shows"
+msgstr "Cómo se ve"
+
+msgid "How it works"
+msgstr "Funcionamiento"
+
+msgid "How long does it take?"
+msgstr "¿Cuánto tarda?"
+
+msgid "How many reports"
+msgstr "Cuántos informes"
+
+msgid "How they are sent"
+msgstr "Por dónde salen"
+
+msgid "How will you use the reports?"
+msgstr "¿Cómo vas a usar los informes?"
+
+msgid "How your customers will see it"
+msgstr "Así lo verán tus clientes"
+
+msgid "I accept the %s"
+msgstr "Acepto las %s"
+
+msgid "I want an invoice in the name of a company or self-employed person"
+msgstr "Quiero factura a nombre de una empresa o autónomo"
+
+msgid "I'd rather paste the API key"
+msgstr "Prefiero pegar la API key"
+
+msgid "If set, the customer has to accept them before paying."
+msgstr "Si la pones, el cliente tiene que aceptarlas antes de pagar."
+
+msgid "If something fails"
+msgstr "Si algo falla"
+
+msgid "If the customer paid and closed the tab, press «Check payment»."
+msgstr "Si el cliente pagó y cerró la pestaña, pulsa «Comprobar pago»."
+
+msgid "If they already paid, they see that we'll email the report as soon as it's ready. If not, to try again in a few minutes. They never see technical details."
+msgstr "Si ya pagó, ve que le enviaremos el informe por email en cuanto esté. Si no pagó, que lo intente en unos minutos. Nunca ve el detalle técnico."
+
+msgid "If you want each customer to get theirs, put their email after the plate and, optionally, their name, separated by commas. You can also paste two or three columns from a spreadsheet."
+msgstr "Si quieres que a cada cliente le llegue el suyo, pon después de la matrícula su email y, si quieres, su nombre, separados por comas. También puedes pegar dos o tres columnas de una hoja de cálculo."
+
+msgid "In progress"
+msgstr "En marcha"
+
+msgid "In test mode only the plates 0000BBB to 0009BBB work."
+msgstr "En pruebas solo funcionan las matrículas 0000BBB a 0009BBB."
+
+msgid "In test mode there are only reports for the sample plates 0000BBB to 0009BBB. Once you switch to production you can request any."
+msgstr "En modo pruebas solo hay informes de las matrículas de ejemplo, de 0000BBB a 0009BBB. Cuando pases a producción podrás pedir cualquiera."
+
+msgid "In the window that just opened"
+msgstr "En la ventana que se ha abierto"
+
+msgid "Info Coche"
+msgstr "Info Coche"
+
+msgid "Insert:"
+msgstr "Insertar:"
+
+msgid "Internal note"
+msgstr "Nota interna"
+
+msgid "Internal note (only your team sees it)"
+msgstr "Nota interna (solo la ve tu equipo)"
+
+msgid "Invoice details"
+msgstr "Datos para la factura"
+
+msgid "Is it an official report?"
+msgstr "¿Es un informe oficial?"
+
+msgid "It could not be completed. Please try again in a few minutes."
+msgstr "No se pudo completar. Inténtalo de nuevo en unos minutos."
+
+msgid "It isn't on any published page yet. We'll create a draft sample page so you can see how it looks and publish it whenever you want."
+msgstr "Aún no está en ninguna página publicada. Te creamos una de muestra en borrador para que veas cómo queda y la publiques cuando quieras."
+
+msgid "It only changes how you see it here: it doesn't charge, refund or send anything."
+msgstr "Solo cambia cómo lo ves aquí: no cobra, no devuelve y no envía nada."
+
+msgid "It usually takes 5 to 20 seconds"
+msgstr "Suele tardar entre 5 y 20 segundos"
+
+msgid "It was interrupted. Retrying doesn't use another credit within 24 hours."
+msgstr "Se interrumpió. Reintentar no gasta otro crédito si es en menos de 24 horas."
+
+msgid "It's being generated right now; wait for it to finish."
+msgstr "Se está generando ahora mismo; espera a que termine."
+
+msgid "It's what your customers see in the form and the emails. Info Coche appears nowhere."
+msgstr "Es lo que ven tus clientes en el formulario y en los emails. Info Coche no aparece en ningún sitio."
+
+msgid "Last 3 months"
+msgstr "Últimos 3 meses"
+
+msgid "Last 30 days"
+msgstr "Últimos 30 días"
+
+msgid "Last 7 days"
+msgstr "Últimos 7 días"
+
+msgid "Last one, to %1$s %2$s ago."
+msgstr "Último, a %1$s hace %2$s."
+
+msgid "Last payment notice: %s."
+msgstr "Último aviso de pago: %s."
+
+msgid "Last year"
+msgstr "Último año"
+
+msgid "Latest requests"
+msgstr "Últimas peticiones"
+
+msgid "Leave a blank line between paragraphs. If the customer gives no name, «Hola {cliente}:» becomes «Hola:». The download button and the attached PDF are added automatically."
+msgstr "Deja una línea en blanco entre párrafos. Si el cliente no deja su nombre, «Hola {cliente}:» queda «Hola:». El botón de descarga y el PDF adjunto se añaden solos."
+
+msgid "Liens, seizures and impoundments"
+msgstr "Cargas, embargos y precintos"
+
+msgid "Line below"
+msgstr "Frase de debajo"
+
+msgid "Log deleted."
+msgstr "Registro borrado."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Look at your sales page"
+msgstr "Mira tu página de venta"
+
+msgid "Marked as «%1$s» by %2$s"
+msgstr "Marcado como «%1$s» por %2$s"
+
+msgid "Message sent to Telegram."
+msgstr "Mensaje enviado a Telegram."
+
+msgid "Mobile"
+msgstr "Móvil"
+
+msgid "More options"
+msgstr "Más opciones"
+
+msgid "My customers buy them on my site"
+msgstr "Los compran mis clientes en mi web"
+
+msgid "My team requests them from here"
+msgstr "Los pide mi equipo desde aquí"
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Name on the payment"
+msgstr "Nombre en el pago"
+
+msgid "New report delivered"
+msgstr "Nuevo informe entregado"
+
+msgid "New report request"
+msgstr "Nueva solicitud de informe"
+
+msgid "New report request: %s"
+msgstr "Nueva solicitud de informe: %s"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "Next page"
+msgstr "Siguientes"
+
+msgid "No"
+msgstr "No"
+
+msgid "No account yet?"
+msgstr "¿Aún no tienes cuenta?"
+
+msgid "No card payments this month"
+msgstr "Sin cobros con tarjeta este mes"
+
+msgid "No connection"
+msgstr "Sin conexión"
+
+msgid "No connection with Info Coche"
+msgstr "No hay conexión con Info Coche"
+
+msgid "No connection with Info Coche. Check that your server can reach the internet."
+msgstr "No hay conexión con Info Coche. Revisa que tu servidor pueda salir a internet."
+
+msgid "No email has gone out yet."
+msgstr "Aún no ha salido ningún email."
+
+msgid "No logo: your name is shown"
+msgstr "Sin logo: sale tu nombre"
+
+msgid "No requests match these filters."
+msgstr "No hay peticiones con estos filtros."
+
+msgid "No requests yet."
+msgstr "Todavía no hay peticiones."
+
+msgid "No requests yet. The first one will show here."
+msgstr "Todavía no hay peticiones. La primera aparecerá aquí."
+
+msgid "No sales on your site in this period."
+msgstr "Sin ventas en tu web en este periodo."
+
+msgid "No valid plate found."
+msgstr "No hay ninguna matrícula válida."
+
+msgid "No. Anyone can request the report for a vehicle registered in Spain."
+msgstr "No. Cualquiera puede pedir el informe de un vehículo matriculado en España."
+
+msgid "Nobody has come back in this period yet."
+msgstr "Aún nadie ha repetido en este periodo."
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "Not allowed."
+msgstr "No autorizado."
+
+msgid "Not connected"
+msgstr "Sin conectar"
+
+msgid "Note added."
+msgstr "Nota añadida."
+
+msgid "Note from %s"
+msgstr "Nota de %s"
+
+msgid "Nothing pending."
+msgstr "No hay nada pendiente."
+
+msgid "Nothing was charged. Retry whenever you want."
+msgstr "No se ha cobrado nada. Reinténtalo cuando quieras."
+
+msgid "Nothing was charged. You can retry it from the request."
+msgstr "No se ha cobrado nada. Puedes reintentarlo desde la petición."
+
+msgid "Notify me"
+msgstr "Avisarme a mí"
+
+msgid "Of %1$s, %2$s is the DGT fee and %3$s your service with VAT. The report costs you one credit."
+msgstr "De %1$s, %2$s son la tasa de la DGT y %3$s tu servicio con IVA. El informe te cuesta un crédito."
+
+msgid "Office"
+msgstr "Oficina"
+
+msgid "Office and batches"
+msgstr "Oficina y lotes"
+
+msgid "Official DGT reports by Info Coche"
+msgstr "Informes DGT oficiales por Info Coche"
+
+msgid "Official report received"
+msgstr "Informe oficial recibido"
+
+msgid "On your pages, [infocoche_precio], [infocoche_precio tipo=\"informe\"] and [infocoche_precio tipo=\"tasa\"] show these amounts and update automatically."
+msgstr "En tus páginas, [infocoche_precio], [infocoche_precio tipo=\"informe\"] y [infocoche_precio tipo=\"tasa\"] muestran estos importes y cambian solos."
+
+msgid "Once you've been paid, generate them and they are sent automatically."
+msgstr "Cuando hayas cobrado, genéralos y se envían solos."
+
+msgid "Once you've been paid, press «Generate and send» in Requests."
+msgstr "Cuando hayas cobrado, pulsa «Generar y enviar» en Peticiones."
+
+msgid "Once you've been paid, press «Generate and send»."
+msgstr "Cuando hayas cobrado, pulsa «Generar y enviar»."
+
+msgid "One"
+msgstr "Uno"
+
+msgid "Only for people signed in to your site, for example members or subscribers. Each report uses one of your credits."
+msgstr "Solo para quien ha iniciado sesión en tu web, por ejemplo socios o clientes con cuota. Cada informe gasta un crédito tuyo."
+
+msgid "Only for people signed in to your site."
+msgstr "Solo para quien ha iniciado sesión en tu web."
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open my account"
+msgstr "Abrir mi cuenta"
+
+msgid "Open my analytics"
+msgstr "Abrir mis analíticas"
+
+msgid "Open requests"
+msgstr "Abrir peticiones"
+
+msgid "Open the batch in Requests"
+msgstr "Abrir el lote en Peticiones"
+
+msgid "Open the request"
+msgstr "Abrir la petición"
+
+msgid "Open your Stripe at %s."
+msgstr "Abre tu Stripe en %s."
+
+msgid "Open: %s"
+msgstr "Abrir: %s"
+
+msgid "Opening infocoche.net"
+msgstr "Abriendo infocoche.net"
+
+msgid "Optional"
+msgstr "Opcional"
+
+msgid "Optional, for example on a car's listing."
+msgstr "Opcional, por ejemplo en la ficha de un coche."
+
+msgid "Optional: the customer ticks «I want an invoice»."
+msgstr "Opcional: el cliente marca «Quiero factura»."
+
+msgid "Ordered"
+msgstr "Pedido"
+
+msgid "Ordered from the office"
+msgstr "Pedido desde la oficina"
+
+msgid "Ordered in a batch"
+msgstr "Pedido en un lote"
+
+msgid "Ordered on your site"
+msgstr "Pedido en tu web"
+
+msgid "Other"
+msgstr "Otro"
+
+msgid "PDF ready"
+msgstr "PDF listo"
+
+msgid "Paid and no report: %s"
+msgstr "Cobrado y sin informe: %s"
+
+msgid "Paid by card · %s"
+msgstr "Pagado con tarjeta · %s"
+
+msgid "Password"
+msgstr "Contraseña"
+
+msgid "Paste it here and press Connect. We do the rest."
+msgstr "Pégala aquí y pulsa Conectar. Nosotros hacemos el resto."
+
+msgid "Paste your Stripe secret key first."
+msgstr "Pega primero tu clave secreta de Stripe."
+
+msgid "Pay %s and get the report"
+msgstr "Pagar %s y recibir el informe"
+
+msgid "Payment"
+msgstr "Cobro"
+
+msgid "Payment cancelled. You haven't been charged."
+msgstr "Pago cancelado. No se te ha cobrado nada."
+
+msgid "Payment confirmed and report sent."
+msgstr "Pago confirmado e informe enviado."
+
+msgid "Payment notice created and card payments enabled."
+msgstr "Aviso de pagos creado y cobro con tarjeta activado."
+
+msgid "Payment received. Generating your report…"
+msgstr "Pago recibido. Generando tu informe…"
+
+msgid "Payments on your site aren't real yet."
+msgstr "Los pagos de tu web no son reales todavía."
+
+msgid "Payments, price and the site's form"
+msgstr "Cobro, precio y formulario de la web"
+
+msgid "Period"
+msgstr "Periodo"
+
+msgid "Phone"
+msgstr "Teléfono"
+
+msgid "Plate"
+msgstr "Matrícula"
+
+msgid "Plate %s"
+msgstr "Matrícula %s"
+
+msgid "Plate <strong>%1$s</strong>, sent to %2$s."
+msgstr "Matrícula <strong>%1$s</strong>, enviado a %2$s."
+
+msgid "Plate <strong>%1$s</strong>. Customer email: %2$s."
+msgstr "Matrícula <strong>%1$s</strong>. Email del cliente: %2$s."
+
+msgid "Plate already filled in"
+msgstr "Matrícula ya escrita"
+
+msgid "Plate and email are always asked. The rest, as you prefer. The less you ask, the more people finish the purchase."
+msgstr "La matrícula y el email van siempre. Lo demás, como prefieras. Cuantos menos datos, más gente termina la compra."
+
+msgid "Plate: %s"
+msgstr "Matrícula: %s"
+
+msgid "Plate: <strong>%s</strong>"
+msgstr "Matrícula: <strong>%s</strong>"
+
+msgid "Plates, one per line"
+msgstr "Matrículas, una por línea"
+
+msgid "Port"
+msgstr "Puerto"
+
+msgid "Port and encryption don't match: use 587 with TLS or 465 with SSL."
+msgstr "El puerto y el cifrado no casan: usa 587 con TLS o 465 con SSL."
+
+msgid "Postcode"
+msgstr "Código postal"
+
+msgid "Preparing the PDF"
+msgstr "Preparando el PDF"
+
+msgid "Press + and search for «Informe DGT»."
+msgstr "Pulsa + y busca «Informe DGT»."
+
+msgid "Press «Request report» and we'll show each step: the DGT, the PDF and the email."
+msgstr "Pulsa «Pedir informe» y te contamos cada paso: la DGT, el PDF y el email."
+
+msgid "Previous"
+msgstr "Anteriores"
+
+msgid "Previous batches"
+msgstr "Lotes anteriores"
+
+msgid "Price"
+msgstr "Precio"
+
+msgid "Price per report"
+msgstr "Precio por informe"
+
+msgid "Production"
+msgstr "Producción"
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Queued"
+msgstr "En cola"
+
+msgid "Queued, starting shortly"
+msgstr "En cola, empieza enseguida"
+
+msgid "Reading your account"
+msgstr "Leyendo tu cuenta"
+
+msgid "Reason: %s"
+msgstr "Motivo: %s"
+
+msgid "Recommended"
+msgstr "Recomendado"
+
+msgid "Refunded"
+msgstr "Devuelto"
+
+msgid "Refunded to the customer"
+msgstr "Devuelto al cliente"
+
+msgid "Refunds"
+msgstr "Devueltas"
+
+msgid "Remove"
+msgstr "Quitar"
+
+msgid "Remove filter"
+msgstr "Quitar filtro"
+
+msgid "Replies go to"
+msgstr "Si responden, llega a"
+
+msgid "Report (VAT included)"
+msgstr "Informe (IVA incluido)"
+
+msgid "Report + DGT fee, and the total"
+msgstr "Informe + tasa DGT, y el total"
+
+msgid "Report already ordered in the last 24 h: no charge."
+msgstr "Informe ya pedido en las últimas 24 h: sin coste."
+
+msgid "Report errors to Info Coche"
+msgstr "Avisar a Info Coche de los errores"
+
+msgid "Report for %s"
+msgstr "Informe de %s"
+
+msgid "Report not generated on %s"
+msgstr "Informe sin generar en %s"
+
+msgid "Report received from the DGT"
+msgstr "Informe recibido de la DGT"
+
+msgid "Report sold: %1$s%2$s"
+msgstr "Informe vendido: %1$s%2$s"
+
+msgid "Reports"
+msgstr "Informes"
+
+msgid "Reports can't be requested without a connection."
+msgstr "Sin conexión no se pueden pedir informes."
+
+msgid "Reports may fail or take longer. It usually comes back in a few minutes; failed ones can be retried at no cost."
+msgstr "Los informes pueden fallar o tardar. Suele volver en unos minutos; los que fallen se pueden reintentar sin coste."
+
+msgid "Reports per day"
+msgstr "Informes por día"
+
+msgid "Reports per day in the last 7 days"
+msgstr "Informes por día en los últimos 7 días"
+
+msgid "Reports per month"
+msgstr "Informes por mes"
+
+msgid "Reports per period, max %d"
+msgstr "Informes por periodo, máximo %d"
+
+msgid "Request %d reports"
+msgstr "Pedir %d informes"
+
+msgid "Request a report"
+msgstr "Pedir un informe"
+
+msgid "Request another"
+msgstr "Pedir otro"
+
+msgid "Request details"
+msgstr "Detalle de la petición"
+
+msgid "Request not allowed."
+msgstr "Petición no autorizada."
+
+msgid "Request not found."
+msgstr "Petición no encontrada."
+
+msgid "Request received. We'll write to the email you gave."
+msgstr "Solicitud recibida. Te escribiremos al email que has indicado."
+
+msgid "Request report"
+msgstr "Pedir informe"
+
+msgid "Request report · 1 credit"
+msgstr "Pedir informe · 1 crédito"
+
+msgid "Request reports"
+msgstr "Pedir informes"
+
+msgid "Request reports, one or in batches"
+msgstr "Pedir informes, uno o en lote"
+
+msgid "Request your first report"
+msgstr "Pide tu primer informe"
+
+msgid "Requesting the report from the DGT"
+msgstr "Pidiendo el informe a la DGT"
+
+msgid "Requests"
+msgstr "Peticiones"
+
+msgid "Requests you have to send yourself"
+msgstr "Solicitudes que tienes que enviar tú"
+
+msgid "Required"
+msgstr "Obligatorio"
+
+msgid "Resend email"
+msgstr "Reenviar email"
+
+msgid "Resent to %s."
+msgstr "Reenviado a %s."
+
+msgid "Resolved by hand"
+msgstr "Resuelto a mano"
+
+msgid "Resolved by hand (delivered another way)"
+msgstr "Resuelto a mano (se entregó por otra vía)"
+
+msgid "Resolved manually"
+msgstr "Resueltas a mano"
+
+msgid "Retry"
+msgstr "Reintentar"
+
+msgid "Retrying doesn't use another credit if it's the same plate within 24 hours."
+msgstr "Reintentar no gasta otro crédito si es la misma matrícula en menos de 24 horas."
+
+msgid "Returning customers"
+msgstr "Clientes que repiten"
+
+msgid "Review"
+msgstr "Revisar"
+
+msgid "Sale on %s"
+msgstr "Venta en %s"
+
+msgid "Sales"
+msgstr "Ventas"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save alerts"
+msgstr "Guardar avisos"
+
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+msgid "Save status"
+msgstr "Guardar estado"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Secure card payment. You get the PDF on screen and by email in under a minute."
+msgstr "Pago seguro con tarjeta. Recibes el PDF en pantalla y por email en menos de un minuto."
+
+msgid "See all"
+msgstr "Ver todas"
+
+msgid "See all from this customer"
+msgstr "Ver todas las de este cliente"
+
+msgid "See how it looks"
+msgstr "Ver cómo queda"
+
+msgid "See in requests"
+msgstr "Ver en peticiones"
+
+msgid "See payments in Stripe"
+msgstr "Ver pagos en Stripe"
+
+msgid "See requests"
+msgstr "Ver peticiones"
+
+msgid "See requests, download and resend"
+msgstr "Ver peticiones, descargar y reenviar"
+
+msgid "See statistics"
+msgstr "Ver estadísticas"
+
+msgid "See which"
+msgstr "Ver cuáles"
+
+msgid "Sell on your site"
+msgstr "Venta en tu web"
+
+msgid "Send a test message"
+msgstr "Enviar un mensaje de prueba"
+
+msgid "Send a test to see how it arrives."
+msgstr "Envía una prueba para ver cómo llega."
+
+msgid "Send diagnostics to Info Coche"
+msgstr "Enviar diagnóstico a Info Coche"
+
+msgid "Send test"
+msgstr "Enviar prueba"
+
+msgid "Send the test to"
+msgstr "Enviar la prueba a"
+
+msgid "Send to"
+msgstr "Enviar a"
+
+msgid "Sender"
+msgstr "Quién envía"
+
+msgid "Sending the email to %s"
+msgstr "Enviando el email a %s"
+
+msgid "Sent"
+msgstr "Enviado"
+
+msgid "Separate several with commas."
+msgstr "Varios separados por comas."
+
+msgid "Server"
+msgstr "Servidor"
+
+msgid "Set up"
+msgstr "Configurar"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Settings and connection"
+msgstr "Ajustes y conexión"
+
+msgid "Settings sections"
+msgstr "Secciones de ajustes"
+
+msgid "Several at once"
+msgstr "Varios a la vez"
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Sign in and press «Allow»"
+msgstr "Entra en tu cuenta y pulsa «Permitir»"
+
+msgid "Sign in to request reports."
+msgstr "Inicia sesión para pedir informes."
+
+msgid "Size"
+msgstr "Tamaño"
+
+msgid "Skip this step"
+msgstr "Saltar este paso"
+
+msgid "So they don't end up in spam, choose your mail provider and enter the password in Settings › Emails."
+msgstr "Para que no acaben en spam, en Ajustes › Emails eliges tu proveedor de correo y pones la contraseña."
+
+msgid "Someone"
+msgstr "Alguien"
+
+msgid "Something went wrong. Please try again."
+msgstr "Algo ha fallado. Inténtalo de nuevo."
+
+msgid "Source"
+msgstr "Origen"
+
+msgid "Start charging for real"
+msgstr "Pasar a cobrar de verdad"
+
+msgid "Statistics"
+msgstr "Estadísticas"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Status changed."
+msgstr "Estado cambiado."
+
+msgid "Stripe connected"
+msgstr "Stripe conectado"
+
+msgid "Stripe connected to %s."
+msgstr "Stripe conectado a %s."
+
+msgid "Stripe connected, in test mode"
+msgstr "Stripe conectado, en pruebas"
+
+msgid "Stripe connected."
+msgstr "Stripe conectado."
+
+msgid "Stripe disconnected: we removed the payment notice from your Stripe and the form switches to «They pay you»."
+msgstr "Stripe desconectado: hemos quitado el aviso de pagos de tu Stripe y el formulario pasa a «Te pagan a ti»."
+
+msgid "Stripe doesn't recognise that key. Copy it again from Developers → API keys."
+msgstr "Stripe no reconoce esa clave. Cópiala otra vez desde Desarrolladores → Claves de API."
+
+msgid "Stripe is in test mode"
+msgstr "Stripe está en modo pruebas"
+
+msgid "Stripe says this payment was not completed. Nothing to send."
+msgstr "Stripe dice que este pago no se ha completado. No hay nada que enviar."
+
+msgid "Subject"
+msgstr "Asunto"
+
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+msgid "Support"
+msgstr "Soporte"
+
+msgid "Taking you to the secure payment…"
+msgstr "Te llevamos al pago seguro…"
+
+msgid "Tax ID (NIF)"
+msgstr "NIF"
+
+msgid "Team"
+msgstr "Equipo"
+
+msgid "Technical data and registration date"
+msgstr "Datos técnicos y fecha de matriculación"
+
+msgid "Technical inspections (ITV) and recorded mileage"
+msgstr "Inspecciones técnicas (ITV) y kilómetros registrados"
+
+msgid "Telegram alerts"
+msgstr "Avisos por Telegram"
+
+msgid "Telegram did not accept it: %s"
+msgstr "Telegram no lo aceptó: %s"
+
+msgid "Telegram did not accept the message."
+msgstr "Telegram no aceptó el mensaje."
+
+msgid "Terms of sale (URL)"
+msgstr "Condiciones de compra (dirección)"
+
+msgid "Test"
+msgstr "Pruebas"
+
+msgid "Test email"
+msgstr "Prueba"
+
+msgid "Test email sent to %s. Check the spam folder too."
+msgstr "Email de prueba enviado a %s. Mira también la carpeta de spam."
+
+msgid "Test from %s: alerts work."
+msgstr "Prueba desde %s: los avisos funcionan."
+
+msgid "Test mode"
+msgstr "Modo pruebas"
+
+msgid "Test mode: reports are samples and don't use real credits. Use the plates 0000BBB to 0009BBB."
+msgstr "Modo pruebas: los informes son de ejemplo y no gastan créditos reales. Usa las matrículas 0000BBB a 0009BBB."
+
+msgid "Test site: use a sample plate, 0000BBB to 0009BBB."
+msgstr "Web en pruebas: usa una matrícula de ejemplo, de 0000BBB a 0009BBB."
+
+msgid "Text"
+msgstr "Texto"
+
+msgid "Text colour"
+msgstr "Color del texto"
+
+msgid "Texts"
+msgstr "Textos"
+
+msgid "That doesn't look like a Stripe secret key: it starts with sk_test_, sk_live_, rk_test_ or rk_live_."
+msgstr "Eso no parece una clave secreta de Stripe: empieza por sk_test_, sk_live_, rk_test_ o rk_live_."
+
+msgid "That doesn't look like an Info Coche API key: it starts with ic_live_ or ic_test_."
+msgstr "Eso no parece una API key de Info Coche: empieza por ic_live_ o ic_test_."
+
+msgid "That's not a base64 PDF."
+msgstr "Eso no es un PDF en base64."
+
+msgid "That's the publishable key (pk_…). We need the secret one, starting with sk_ or rk_."
+msgstr "Esa es la clave publicable (pk_…). Necesitamos la secreta, la que empieza por sk_ o rk_."
+
+msgid "The API key is not valid or has been revoked."
+msgstr "La API key no es válida o ha sido revocada."
+
+msgid "The DGT could not issue the report. Retry in a few minutes; if it fails again, write to us."
+msgstr "La DGT no ha podido emitir el informe. Reintenta en unos minutos; si vuelve a fallar, escríbenos."
+
+msgid "The DGT is not responding right now"
+msgstr "La DGT no responde ahora mismo"
+
+msgid "The DGT isn't responding right now. Retry in a few minutes."
+msgstr "La DGT no responde ahora mismo. Reintenta en unos minutos."
+
+msgid "The DGT service isn't available right now. Try again in a few minutes."
+msgstr "El servicio de la DGT no está disponible ahora mismo. Vuelve a intentarlo en unos minutos."
+
+msgid "The DNI or NIE is not valid. Check the numbers and the letter."
+msgstr "El DNI o NIE no es válido. Revisa los números y la letra."
+
+msgid "The PDF could not be saved on your server."
+msgstr "No se pudo guardar el PDF en tu servidor."
+
+msgid "The PDF is no longer on your server (it's deleted after the time set in Settings). Your customer has it in their email."
+msgstr "El PDF ya no está en tu servidor (se borra pasado el tiempo que pusiste en Ajustes). Tu cliente lo tiene en su email."
+
+msgid "The PDF is no longer on your server. Your customer has it in their email."
+msgstr "El PDF ya no está en tu servidor. Tu cliente lo tiene en su email."
+
+msgid "The bot token or the chat is missing."
+msgstr "Falta el token del bot o el chat."
+
+msgid "The connection expired. Press «Connect» again."
+msgstr "La conexión ha caducado. Vuelve a pulsar «Conectar»."
+
+msgid "The customer did not finish paying"
+msgstr "El cliente no terminó el pago"
+
+msgid "The customer has already paid %s and sees on your site that we'll email it. Press <strong>Retry</strong> as soon as possible (the same plate within 24 hours doesn't use another credit). If it can't be done, refund them in Stripe."
+msgstr "El cliente ya ha pagado %s y ve en tu web que se lo enviaremos por email. Pulsa <strong>Reintentar</strong> en cuanto se pueda (si es la misma matrícula en 24 horas no gasta otro crédito). Si no se puede, devuélvele el pago desde Stripe."
+
+msgid "The customer has not downloaded it from the link yet"
+msgstr "El cliente aún no lo ha descargado desde el enlace"
+
+msgid "The email could not be sent. Check Settings > Emails."
+msgstr "No se pudo enviar el email. Revisa Ajustes > Emails."
+
+msgid "The email did not go out"
+msgstr "El email no salió"
+
+msgid "The email is not valid."
+msgstr "El email no es válido."
+
+msgid "The form isn't on your site yet"
+msgstr "El formulario aún no está en tu web"
+
+msgid "The host's. It may end up in spam."
+msgstr "El del hosting. Puede acabar en spam."
+
+msgid "The invoice tax ID is not valid."
+msgstr "El NIF de la factura no es válido."
+
+msgid "The key is stored in your WordPress and only used from your server. The money goes straight to your Stripe account."
+msgstr "La clave se guarda en tu WordPress y solo se usa desde tu servidor. El dinero va directo a tu cuenta de Stripe."
+
+msgid "The last email did not go out."
+msgstr "El último email no salió."
+
+msgid "The last send failed."
+msgstr "El último envío falló."
+
+msgid "The link has expired or is not valid."
+msgstr "El enlace ha caducado o no es válido."
+
+msgid "The mail server rejects the username or password. The username is usually the full email."
+msgstr "El servidor de correo rechaza el usuario o la contraseña. El usuario suele ser el email completo."
+
+msgid "The number of credits must be a whole number above 0."
+msgstr "El número de créditos tiene que ser un entero mayor que 0."
+
+msgid "The page could not be created."
+msgstr "No se pudo crear la página."
+
+msgid "The payment could not be opened. Please try again in a few minutes."
+msgstr "No se pudo abrir el pago. Inténtalo de nuevo en unos minutos."
+
+msgid "The payment notice could not be created."
+msgstr "No se pudo crear el aviso de pagos."
+
+msgid "The payment notice is set up; the first one will arrive with the first payment."
+msgstr "El aviso de pagos está creado; el primero llegará con el primer pago."
+
+msgid "The price per report is missing."
+msgstr "Falta el precio por informe."
+
+msgid "The report can't be requested from the DGT right now. Retry in a few minutes."
+msgstr "Ahora mismo no se puede pedir el informe a la DGT. Reintenta en unos minutos."
+
+msgid "The report is ready, but the email did not go out. Download it or resend it from Requests."
+msgstr "El informe está listo, pero el email no salió. Descárgalo o reenvíalo desde Peticiones."
+
+msgid "The response didn't include the PDF."
+msgstr "La respuesta no traía el PDF."
+
+msgid "The server %s doesn't exist. Check the name (for example smtp.ionos.es or smtp.gmail.com)."
+msgstr "No existe el servidor %s. Revisa el nombre (por ejemplo smtp.ionos.es o smtp.gmail.com)."
+
+msgid "The service isn't available right now."
+msgstr "El servicio no está disponible en este momento."
+
+msgid "The service isn't available right now. You haven't been charged."
+msgstr "El servicio no está disponible en este momento. No se te ha cobrado nada."
+
+msgid "The terms of use haven't been accepted: sign in to your infocoche.net dashboard and accept them."
+msgstr "Falta aceptar las condiciones de uso: entra en tu panel de infocoche.net y acéptalas."
+
+msgid "The window closed before finishing. Press «Connect» again."
+msgstr "Se cerró la ventana antes de terminar. Vuelve a pulsar «Conectar»."
+
+msgid "There's no report to resend."
+msgstr "No hay informe que reenviar."
+
+msgid "They are requested one by one, in the background. You can close this page: they carry on and you'll see them in Requests. A plate repeated within 24 hours doesn't use another credit."
+msgstr "Se piden de uno en uno, en segundo plano. Puedes cerrar esta página: siguen solos y los verás en Peticiones. Una matrícula repetida en 24 horas no gasta otro crédito."
+
+msgid "They leave the plate and their email. We notify you, you charge however you like (bank transfer, Bizum, at the office) and send it with one click. No credit is used until then."
+msgstr "Dejan la matrícula y su email. Te avisamos, cobras como quieras (Bizum, transferencia, en la oficina) y lo envías con un clic. No gasta crédito hasta entonces."
+
+msgid "They may have opened the attachment."
+msgstr "Puede que lo haya abierto del adjunto."
+
+msgid "They ordered on your site. Once you've been paid, generate them and they are sent automatically."
+msgstr "Lo pidieron en tu web. Cuando hayas cobrado, genéralos y se envían solos."
+
+msgid "They pay with Stripe and get the report instantly, at any time. The money goes to your account."
+msgstr "Pagan con Stripe y reciben el informe al momento, a cualquier hora. El dinero va a tu cuenta."
+
+msgid "They pay you"
+msgstr "Te pagan a ti"
+
+msgid "This data is stored on your site with each request and shows in Requests and the CSV. Include it in your privacy policy."
+msgstr "Estos datos se guardan en tu web junto a cada petición y los ves en Peticiones y en el CSV. Inclúyelos en tu política de privacidad."
+
+msgid "This key can't create the payment notice. Use the secret key (sk_…) or give your restricted key write access to «Webhook Endpoints» and connect again."
+msgstr "Esta clave no puede crear el aviso de pagos. Usa la clave secreta (sk_…) o da a tu clave restringida permiso de escritura en «Webhook Endpoints» y vuelve a conectar."
+
+msgid "This month"
+msgstr "Este mes"
+
+msgid "This site is already connected to another Info Coche account. Disconnect it from that account or write to info@infocoche.net."
+msgstr "Esta web ya está conectada a otra cuenta de Info Coche. Desconéctala desde esa cuenta o escríbenos a info@infocoche.net."
+
+msgid "This way we can help before you write to us."
+msgstr "Así te podemos ayudar antes de que nos escribas."
+
+msgid "This week"
+msgstr "Esta semana"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "To %s. Errors are always notified."
+msgstr "A %s. Los errores te los avisamos siempre."
+
+msgid "To call them if needed."
+msgstr "Para llamarle si hace falta."
+
+msgid "To generate"
+msgstr "Por generar"
+
+msgid "To generate (it can be generated from here)"
+msgstr "Por generar (se podrá generar desde aquí)"
+
+msgid "To get this site's sales and errors in a Telegram group or channel. Create a bot with @BotFather, add it to the group and paste its token and the chat id here."
+msgstr "Para recibir en un grupo o canal de Telegram las ventas y los errores de esta web. Crea un bot con @BotFather, añádelo al grupo y pega aquí su token y el identificador del chat."
+
+msgid "To greet them by name in the email."
+msgstr "Para saludarle por su nombre en el email."
+
+msgid "Today"
+msgstr "Hoy"
+
+msgid "Too many requests in a row. Try again in a while."
+msgstr "Demasiadas peticiones seguidas. Inténtalo dentro de un rato."
+
+msgid "Too much time has passed. Press «Connect» again."
+msgstr "Ha pasado demasiado tiempo. Vuelve a pulsar «Conectar»."
+
+msgid "Top up"
+msgstr "Recargar"
+
+msgid "Top up before your customers are left without a report."
+msgstr "Recarga antes de que tus clientes se queden sin informe."
+
+msgid "Top up credits"
+msgstr "Recargar créditos"
+
+msgid "Top up credits and open the account"
+msgstr "Recargar créditos y abrir la cuenta"
+
+msgid "Top up now"
+msgstr "Recargar ahora"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Total only"
+msgstr "Solo el total"
+
+msgid "Town"
+msgstr "Población"
+
+msgid "Trading name"
+msgstr "Nombre comercial"
+
+msgid "Try a payment on your site with the card 4242 4242 4242 4242, any future date and any CVC. When everything works, paste your live key (sk_live_…) and connect."
+msgstr "Prueba un pago en tu web con la tarjeta 4242 4242 4242 4242, cualquier fecha futura y cualquier CVC. Cuando todo vaya bien, pega tu clave real (sk_live_…) y conecta."
+
+msgid "Try the plate 0000BBB: it's a sample and costs nothing."
+msgstr "Prueba con la matrícula 0000BBB: es de ejemplo y no gasta."
+
+msgid "Turn on"
+msgstr "Activar"
+
+msgid "Unconfirmed payments"
+msgstr "Pagos sin confirmar"
+
+msgid "Updates as you type. The button does nothing here."
+msgstr "Se actualiza mientras escribes. El botón no hace nada aquí."
+
+msgid "Use"
+msgstr "Uso"
+
+msgid "Use a shortcode block with:"
+msgstr "Usa un bloque de shortcode con:"
+
+msgid "Use your email to see what your customer receives."
+msgstr "Pon tu email para ver lo que recibe tu cliente."
+
+msgid "Used to limit orders per visitor. Only set it if your site uses one."
+msgstr "Sirve para limitar los pedidos por visitante. Márcalo solo si tu web lo usa."
+
+msgid "Username"
+msgstr "Usuario"
+
+msgid "Uses %s, which you already have installed."
+msgstr "Usa %s, que ya tienes instalado."
+
+msgid "Usually less than a minute. It arrives by email as a PDF."
+msgstr "Normalmente menos de un minuto. Te llega por email en PDF."
+
+msgid "Usually there's nothing to change here."
+msgstr "Lo normal es no tocar nada de esto."
+
+msgid "VAT (21% of the service)"
+msgstr "IVA (21 % del servicio)"
+
+msgid "VAT and DGT fee included."
+msgstr "IVA y tasa DGT incluidos."
+
+msgid "VAT and DGT fee included. Change it any time in «Sell on your site»."
+msgstr "IVA y tasa DGT incluidos. Lo cambias cuando quieras en «Venta en tu web»."
+
+msgid "VAT included"
+msgstr "IVA incluido"
+
+msgid "Vehicle DGT report"
+msgstr "Informe DGT del vehículo"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "View the log"
+msgstr "Ver el registro"
+
+msgid "Waiting for confirmation"
+msgstr "Esperando confirmación"
+
+msgid "Waiting for payment"
+msgstr "Esperando el pago"
+
+msgid "Waiting for you to generate it"
+msgstr "Esperando a que lo generes"
+
+msgid "Wants an invoice"
+msgstr "Quiere factura"
+
+msgid "Warn me earlier"
+msgstr "Avisarme antes"
+
+msgid "We can't find this purchase."
+msgstr "No encontramos esta compra."
+
+msgid "We check the letter is correct."
+msgstr "Comprobamos que la letra es correcta."
+
+msgid "We couldn't confirm the payment. If you were charged, write to us and we'll sort it out."
+msgstr "No hemos podido confirmar el pago. Si se te ha cobrado, escríbenos y lo resolvemos."
+
+msgid "We couldn't generate the report right now. Please try again in a few minutes."
+msgstr "No hemos podido generar el informe ahora mismo. Inténtalo de nuevo en unos minutos."
+
+msgid "We create a key for this site only"
+msgstr "Creamos una clave solo para esta web"
+
+msgid "We email you before you run out of credits."
+msgstr "Te escribimos antes de que te quedes sin créditos."
+
+msgid "We keep it on your site"
+msgstr "Lo guardamos en tu web"
+
+msgid "We notify you of each request; you charge however you like and send it with one click."
+msgstr "Te avisamos de cada solicitud; cobras como quieras y lo envías con un clic."
+
+msgid "We'll contact you for payment and email you the report."
+msgstr "Te contactamos para el pago y te enviamos el informe por email."
+
+msgid "We're getting too many requests right now. Try again in a while."
+msgstr "Ahora mismo recibimos demasiadas solicitudes. Inténtalo dentro de un rato."
+
+msgid "We've also sent it to %s."
+msgstr "También te lo hemos enviado a %s."
+
+msgid "We've created it as a draft, with the form and FAQs. Review it and publish it."
+msgstr "Te la hemos creado en borrador, con el formulario y preguntas frecuentes. Revísala y publícala."
+
+msgid "We've received your payment, but the report is delayed. We'll email it as soon as it's ready; you don't need to do anything."
+msgstr "Hemos recibido tu pago, pero el informe se está retrasando. Te lo enviaremos por email en cuanto esté listo; no tienes que hacer nada."
+
+msgid "Web"
+msgstr "Web"
+
+msgid "Weekly sales summary, on Mondays"
+msgstr "Resumen semanal de ventas, los lunes"
+
+msgid "What each person can do"
+msgstr "Qué puede hacer cada uno"
+
+msgid "What failed and in which version, without your customers' data, so we can help before you write to us."
+msgstr "Qué falló y en qué versión, sin datos de tus clientes, para poder ayudarte antes de que nos escribas."
+
+msgid "What failed and the plugin version; never your customers' data."
+msgstr "Qué falló y la versión del plugin; nunca datos de tus clientes."
+
+msgid "What the report includes"
+msgstr "Qué incluye el informe"
+
+msgid "What your customer pays"
+msgstr "Lo que paga tu cliente"
+
+msgid "What your customer receives"
+msgstr "Así le llega a tu cliente"
+
+msgid "What your customer sees in their inbox."
+msgstr "Lo que ve tu cliente en su bandeja de entrada."
+
+msgid "When"
+msgstr "Cuándo"
+
+msgid "When a customer requests a report and I have to send it"
+msgstr "Cuando un cliente pide un informe y tengo que enviarlo yo"
+
+msgid "When fewer than"
+msgstr "Cuando queden menos de"
+
+msgid "When they buy on your site"
+msgstr "Cuándo te compran en tu web"
+
+msgid "When, at the current pace, fewer than"
+msgstr "Cuando, al ritmo de ahora, queden menos de"
+
+msgid "Where the form is"
+msgstr "Dónde está el formulario"
+
+msgid "Who in your team can request them?"
+msgstr "¿Quién de tu equipo puede pedirlos?"
+
+msgid "Why (optional): «sent it by WhatsApp», «refunded in Stripe»…"
+msgstr "Por qué (opcional): «se lo mandé por WhatsApp», «devuelto en Stripe»…"
+
+msgid "With 0 days the PDFs are never deleted."
+msgstr "Con 0 días los PDF no se borran nunca."
+
+msgid "With Google it's an «app password», not your usual one."
+msgstr "En Google es una «contraseña de aplicación», no la de siempre."
+
+msgid "With errors"
+msgstr "Con error"
+
+msgid "With my email"
+msgstr "Con mi correo"
+
+msgid "With the PDF attached and only your brand. Updates when you save."
+msgstr "Con el PDF adjunto y solo con tu marca. Se actualiza al guardar."
+
+msgid "With the site's mail"
+msgstr "Con el correo de la web"
+
+msgid "With your Stripe account. They get the report instantly, at any time."
+msgstr "Con tu cuenta de Stripe. Reciben el informe al momento, a cualquier hora."
+
+msgid "With your brand and the PDF attached"
+msgstr "Con tu marca y el PDF adjunto"
+
+msgid "With your own mail they reach the inbox, not spam."
+msgstr "Con tu propio correo llegan a la bandeja de entrada y no a spam."
+
+msgid "WordPress editor"
+msgstr "Editor de WordPress"
+
+msgid "Working"
+msgstr "Funcionando"
+
+msgid "Write the note."
+msgstr "Escribe la nota."
+
+msgid "Yes. It's the data the DGT holds for that vehicle."
+msgstr "Sí. Son los datos que constan en la DGT para ese vehículo."
+
+msgid "You"
+msgstr "Tú"
+
+msgid "You can request reports now. This is what we recommend next:"
+msgstr "Ya puedes pedir informes. Esto es lo que te recomendamos ahora:"
+
+msgid "You can tick both. You can change it whenever you want."
+msgstr "Puedes marcar las dos. Lo podrás cambiar cuando quieras."
+
+msgid "You cancelled the connection."
+msgstr "Has cancelado la conexión."
+
+msgid "You don't have permission to open the Info Coche account."
+msgstr "No tienes permiso para entrar en la cuenta de Info Coche."
+
+msgid "You have %d credits left."
+msgstr "Te quedan %d créditos."
+
+msgid "You have a draft sample page with the form, what the report includes and FAQs."
+msgstr "Tienes una página de muestra en borrador, con el formulario, lo que incluye el informe y preguntas frecuentes."
+
+msgid "You have a draft sample page. Review it and publish it."
+msgstr "Tienes una página de muestra en borrador. Revísala y publícala."
+
+msgid "You have no credits left. Top up a pack at infocoche.net."
+msgstr "No te quedan créditos. Recarga un pack en infocoche.net."
+
+msgid "You have to accept the terms of sale."
+msgstr "Tienes que aceptar las condiciones de compra."
+
+msgid "You'll find it on infocoche.net, in your dashboard, API section. It is only used from your server."
+msgstr "La encuentras en infocoche.net, en tu panel, sección API. Solo se usa desde tu servidor."
+
+msgid "You'll see the batch here"
+msgstr "Aquí verás el lote"
+
+msgid "You'll see the progress here"
+msgstr "Aquí verás cómo va"
+
+msgid "Your Info Coche account"
+msgstr "Tu cuenta de Info Coche"
+
+msgid "Your Info Coche account doesn't have website access enabled yet. Ask for it at infocoche.net/plugin/."
+msgstr "Tu cuenta de Info Coche todavía no tiene activado el acceso para webs. Pídelo en infocoche.net/plugin/."
+
+msgid "Your Stripe account"
+msgstr "Tu cuenta de Stripe"
+
+msgid "Your WordPress user can't change the connection."
+msgstr "Tu usuario de WordPress no puede cambiar la conexión."
+
+msgid "Your brand"
+msgstr "Tu marca"
+
+msgid "Your browser blocked the window. Allow pop-ups for this site and press again."
+msgstr "Tu navegador ha bloqueado la ventana. Permite las ventanas emergentes de este sitio y vuelve a pulsar."
+
+msgid "Your company's: Google, Microsoft, IONOS…"
+msgstr "El de tu empresa: Google, Microsoft, IONOS…"
+
+msgid "Your customer"
+msgstr "Tu cliente"
+
+msgid "Your customer already has it by email. The PDF is deleted, not the request."
+msgstr "Tu cliente ya lo tiene en su email. Se borra el PDF, no la petición."
+
+msgid "Your customer's email"
+msgstr "El email de tu cliente"
+
+msgid "Your customers can download the report for 7 days with the email link. From here you can download or resend it while it is still on your server."
+msgstr "Tus clientes pueden descargar el informe durante 7 días con el enlace del email. Desde aquí puedes descargarlo o reenviarlo mientras siga en tu servidor."
+
+msgid "Your customers can't buy until you top up. They are not charged anything."
+msgstr "Tus clientes no pueden comprar hasta que recargues. No se les cobra nada."
+
+msgid "Your customers see your name and logo in the form and the email. We've filled it in with your site's details."
+msgstr "Tus clientes ven tu nombre y tu logo en el formulario y en el email. Lo hemos rellenado con los datos de tu web."
+
+msgid "Your full analytics"
+msgstr "Tus analíticas completas"
+
+msgid "Your report is ready"
+msgstr "Tu informe está listo"
+
+msgid "Your reports come from your account: each one uses a credit, DGT fee included."
+msgstr "Tus informes salen de tu cuenta: cada uno gasta un crédito, con la tasa de la DGT incluida."
+
+msgid "Your server can't connect to Stripe: %s"
+msgstr "Tu servidor no consigue conectar con Stripe: %s"
+
+msgid "Your site"
+msgstr "Tu web"
+
+msgid "Your site can't connect to %s: the mail ports (587 and 465) are closed on your server. Many hosts and VPS block outgoing mail by default. Ask your provider to unblock outgoing SMTP and try again."
+msgstr "Tu web no puede conectar con %s: los puertos de correo (587 y 465) están cerrados en tu servidor. Muchos hostings y VPS bloquean la salida de correo por defecto. Pide a tu proveedor que desbloquee la salida SMTP de tu servidor y vuelve a probar."
+
+msgid "Your site can't reach %1$s on port %2$d, but it can on %3$d. Change the port (587 with TLS, 465 with SSL)."
+msgstr "Tu web no llega a %1$s por el puerto %2$d, pero sí por el %3$d. Cambia el puerto (587 con TLS, 465 con SSL)."
+
+msgid "Your site is not connected to Info Coche"
+msgstr "Tu web no está conectada a Info Coche"
+
+msgid "Your site isn't reachable from the internet over https (for example, it's on your computer), so Stripe can't notify it of payments. You can still charge: the report is sent when the customer returns to your site after paying."
+msgstr "Tu web no es accesible desde internet con https (por ejemplo, está en tu ordenador), así que Stripe no puede avisarla de los pagos. Puedes cobrar igual: el informe se envía cuando el cliente vuelve a tu web tras pagar."
+
+msgid "Your site sends with the host's mail, which is often inactive or ends up in spam. Turn on «Send the reports with my own mail server» or install an SMTP plugin."
+msgstr "Tu web envía con el correo del hosting, que a menudo no está activo o acaba en spam. Activa «Enviar los informes con mi propio servidor de correo» o instala un plugin SMTP."
+
+msgid "Your site's address doesn't match the one that asked for the connection. Check the site address in Settings > General."
+msgstr "La dirección de tu web no coincide con la que pidió la conexión. Revisa la dirección del sitio en Ajustes > Generales."
+
+msgid "Your site's form adapts to what you choose."
+msgstr "El formulario de tu web se adapta a lo que elijas."
+
+msgid "Your week"
+msgstr "Tu semana"
+
+msgid "Your weekly reports summary"
+msgstr "Tu resumen semanal de informes"
+
+msgid "always everything"
+msgstr "siempre todo"
+
+msgid "and the"
+msgstr "y la"
+
+msgid "credits remain"
+msgstr "créditos"
+
+msgid "days remain"
+msgstr "días"
+
+msgid "infocoche.net opens in a window: sign in with your email and press «Allow». No keys to copy."
+msgstr "Se abre infocoche.net en una ventana, entras con tu email y pulsas «Permitir». Sin copiar claves."
+
+msgid "link days"
+msgstr "días del enlace"
+
+msgid "name"
+msgstr "nombre"
+
+msgid "no details"
+msgstr "sin detalle"
+
+msgid "optional"
+msgstr "opcional"
+
+msgid "optional; otherwise you download it"
+msgstr "opcional; si no, lo descargas tú"
+
+msgid "plate"
+msgstr "matrícula"
+
+msgid "plates"
+msgstr "matrículas"
+
+msgid "privacy policy"
+msgstr "privacidad"
+
+msgid "terms of sale"
+msgstr "condiciones de compra"
+
+msgid "the previous month"
+msgstr "el mes anterior"
+
+msgid "the previous week"
+msgstr "la semana anterior"
+
+msgid "the previous year"
+msgstr "el año anterior"
+
+msgid "unknown error"
+msgstr "error desconocido"
+
+msgid "your brand"
+msgstr "tu marca"
+
+msgid "your site's mail"
+msgstr "el correo de tu web"
+
+msgid "{precio} inserts the amount."
+msgstr "{precio} pone el importe."
+
+msgid "•••••••• saved"
+msgstr "•••••••• guardado"
+
+msgid "•••••••• saved; type to change it"
+msgstr "•••••••• guardada; escribe para cambiarla"
+
+msgid "%d customer is waiting for their report"
+msgid_plural "%d customers are waiting for their report"
+msgstr[0] "%d cliente espera su informe"
+msgstr[1] "%d clientes esperan su informe"
+
+msgid "%d payment"
+msgid_plural "%d payments"
+msgstr[0] "%d pago"
+msgstr[1] "%d pagos"
+
+msgid "%d report could not be generated"
+msgid_plural "%d reports could not be generated"
+msgstr[0] "%d informe no se pudo generar"
+msgstr[1] "%d informes no se pudieron generar"
+
+msgid "%d report delivered."
+msgid_plural "%d reports delivered."
+msgstr[0] "%d informe entregado."
+msgstr[1] "%d informes entregados."
+
+msgid "%d returning"
+msgid_plural "%d returning"
+msgstr[0] "%d repite"
+msgstr[1] "%d repiten"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d usuario"
+msgstr[1] "%d usuarios"
+
+msgid "%d with errors"
+msgid_plural "%d with errors"
+msgstr[0] "%d con error"
+msgstr[1] "%d con error"
+
+msgid "%s credit"
+msgid_plural "%s credits"
+msgstr[0] "%s crédito"
+msgstr[1] "%s créditos"
+
+msgid "Customer: %1$s · %2$d report"
+msgid_plural "Customer: %1$s · %2$d reports"
+msgstr[0] "Cliente: %1$s · %2$d informe"
+msgstr[1] "Cliente: %1$s · %2$d informes"
+
+msgid "Generate and send %d report"
+msgid_plural "Generate and send all %d"
+msgstr[0] "Generar y enviar"
+msgstr[1] "Generar y enviar los %d"
+
+msgid "You have %d credit left"
+msgid_plural "You have %d credits left"
+msgstr[0] "Te queda %d crédito"
+msgstr[1] "Te quedan %d créditos"
+
+msgid "report"
+msgid_plural "reports"
+msgstr[0] "informe"
+msgstr[1] "informes"
+
+msgid "credits"
+msgstr "créditos"
+
+msgid "days"
+msgstr "días"
+
+msgid "Sell Spanish vehicle history reports from DGT data on your site, with your brand: plate form, Stripe payments and PDF delivery by email. Info Coche manages the DGT fee; you only use credits."
+msgstr "Vende informes de historial de vehículos con datos de la DGT desde tu web: formulario por matrícula, cobro con Stripe y entrega del PDF por email con tu marca. La tasa la gestiona Info Coche; tú solo consumes créditos."
+
+msgid "There is no card payment to refund here."
+msgstr "Aquí no hay ningún pago con tarjeta que devolver."
+
+msgid "Stripe did not refund it: %s"
+msgstr "Stripe no lo ha devuelto: %s"
+
+msgid "Refunded %1$s in Stripe (%2$s)."
+msgstr "Devueltos %1$s en Stripe (%2$s)."
+
+msgid "%s refunded. The customer sees it on their card in 5 to 10 days."
+msgstr "%s devueltos. El cliente lo verá en su tarjeta en 5 a 10 días."
+
+msgid "Refund %s to the customer in Stripe? This cannot be undone."
+msgstr "¿Devolver %s al cliente en Stripe? No se puede deshacer."
+
+msgid "Refund the payment in Stripe"
+msgstr "Devolver el pago en Stripe"
+
+msgid "Open your Stripe at %s and press «Create restricted key»."
+msgstr "Abre tu Stripe en %s y pulsa «Crear clave restringida»."
+
+msgid "Name it, for example, «Web: DGT reports», and give «Write» to these three permissions and nothing else:"
+msgstr "Ponle un nombre, por ejemplo «Web: informes DGT», y da «Escritura» a estos tres permisos y a nada más:"
+
+msgid "to create the payment page"
+msgstr "para crear la página de pago"
+
+msgid "to set up the payment notice"
+msgstr "para crear el aviso de pagos"
+
+msgid "to refund from the request (optional)"
+msgstr "para devolver desde la petición (opcional)"
+
+msgid "Create it, copy the key (rk_live_…), paste it here and press Connect. We check it has what it needs."
+msgstr "Créala, copia la clave (rk_live_…), pégala aquí y pulsa Conectar. Comprobamos que tiene lo que hace falta."
+
+msgid "A restricted key can only do those things: it can't see your balance, your customers or move money out. To test first, do the same in test mode (rk_test_…). The general secret key (sk_…) also works, but it can do everything."
+msgstr "Una clave restringida solo puede hacer eso: no ve tu saldo ni tus clientes ni puede sacar dinero. Para probar antes, haz lo mismo en modo de prueba (rk_test_…). La clave secreta general (sk_…) también sirve, pero puede hacerlo todo."
+
+msgid "This key can't create payments. In your restricted key, give «Write» to «Checkout Sessions» and connect again."
+msgstr "Esta clave no puede crear pagos. En tu clave restringida, da «Escritura» a «Checkout Sessions» y vuelve a conectar."
+
+msgid "your Stripe key can't refund. Give «Write» to «Refunds» in the restricted key, or refund it in Stripe."
+msgstr "tu clave de Stripe no puede devolver. Da «Escritura» a «Refunds» en la clave restringida o devuélvelo en Stripe."
+
+msgid "This key can't refund: refunds are done in Stripe. To do them from the request, give «Write» to «Refunds» in the key and press «Check the connection»."
+msgstr "Esta clave no puede devolver: las devoluciones se hacen en Stripe. Para hacerlas desde la petición, da «Escritura» a «Refunds» en la clave y pulsa «Comprobar la conexión»."
+
+msgid "Update the Info Coche plugin on your site"
+msgstr "Actualiza el plugin de Info Coche en tu web"
+
+msgid "Your site can't request reports until you update the Info Coche plugin"
+msgstr "Tu web no puede pedir informes hasta que actualices el plugin de Info Coche"
+
+msgid "Your site %1$s has version %2$s of the Info Coche plugin."
+msgstr "Tu web %1$s tiene la versión %2$s del plugin de Info Coche."
+
+msgid "Update it soon so everything keeps working."
+msgstr "Actualízalo pronto para que todo siga funcionando."
+
+msgid "This version can no longer request reports. Update it to continue."
+msgstr "Esta versión ya no puede pedir informes. Actualízalo para seguir."
+
+msgid "Update it in WordPress, Plugins: %s"
+msgstr "Actualízalo en WordPress, Plugins: %s"
+
+msgid "Tip: turn on automatic updates for the plugin and you won't have to do it by hand."
+msgstr "Consejo: activa las actualizaciones automáticas del plugin y no tendrás que hacerlo a mano."
+
+msgid "This version of the plugin can no longer request reports. Update it in WordPress, Plugins."
+msgstr "Esta versión del plugin ya no puede pedir informes. Actualízalo en WordPress, Plugins."
+
+msgid "Update the Info Coche plugin"
+msgstr "Actualiza el plugin de Info Coche"
+
+msgid "This version of the plugin can no longer request reports"
+msgstr "Esta versión del plugin ya no puede pedir informes"
+
+msgid "You have version %1$s; Info Coche asks for %2$s or later."
+msgstr "Tienes la versión %1$s; Info Coche pide la %2$s o posterior."
+
+msgid "Update now"
+msgstr "Actualizar ahora"
+
+msgid "Info Coche — DGT reports:"
+msgstr "Info Coche — Informes DGT:"
+
+msgid "this version can no longer request reports. Update the plugin to continue."
+msgstr "esta versión ya no puede pedir informes. Actualiza el plugin para seguir."
+
+msgid "Info Coche asks you to update the plugin so everything keeps working."
+msgstr "Info Coche te pide actualizar el plugin para que todo siga funcionando."
+
+msgid "Automatic updates on."
+msgstr "Actualizaciones automáticas activadas."
+
+msgid "Automatic updates off."
+msgstr "Actualizaciones automáticas desactivadas."
+
+msgid "Update the plugin automatically"
+msgstr "Actualizar el plugin automáticamente"
+
+msgid "WordPress installs new versions on its own, so you always have the fixes and changes in the DGT."
+msgstr "WordPress instala las versiones nuevas solo, así siempre tienes los arreglos y los cambios de la DGT."
+
+msgid "Updates"
+msgstr "Actualizaciones"
+
+msgid "Version %s."
+msgstr "Versión %s."
+
+msgid "WordPress updates it automatically."
+msgstr "WordPress lo actualiza automáticamente."
+
+msgid "Automatic updates are off: you'll have to update it by hand in Plugins."
+msgstr "Las actualizaciones automáticas están desactivadas: tendrás que actualizarlo a mano en Plugins."
+
+msgid "Turn off automatic updates"
+msgstr "Desactivar las actualizaciones automáticas"
+
+msgid "Turn on automatic updates"
+msgstr "Activar las actualizaciones automáticas"
+
+msgid "Report the plugin's errors to Info Coche"
+msgstr "Avisar a Info Coche de los errores del plugin"
+
+msgid "What failed and the plugin version, never your customers' data, so we can fix it before you have to write to us. You can change it in Settings › Advanced."
+msgstr "Qué falló y la versión del plugin, nunca datos de tus clientes, para arreglarlo antes de que tengas que escribirnos. Puedes cambiarlo en Ajustes › Avanzado."
+
+msgid "Ask for one and we'll activate it the same day: first a test account, so you see it working, then the real one."
+msgstr "Pídela y te la activamos el mismo día: primero una cuenta de pruebas, para que lo veas funcionando, y luego la real."
+
+msgid "I don't have an account"
+msgstr "No tengo cuenta"
+
+msgid "Which account"
+msgstr "Qué cuenta"
+
+msgid "Test account"
+msgstr "Cuenta de pruebas"
+
+msgid "Sample reports with the plates 0000BBB to 0009BBB; nothing is charged. New accounts start here."
+msgstr "Informes de ejemplo con las matrículas 0000BBB a 0009BBB; no se cobra nada. Las cuentas nuevas empiezan aquí."
+
+msgid "Real account"
+msgstr "Cuenta real"
+
+msgid "Real reports for any vehicle; each one uses a credit."
+msgstr "Informes reales de cualquier vehículo; cada uno gasta un crédito."
+
+msgid "Info Coche Informes – Vehicle history reports from DGT data"
+msgstr "Info Coche Informes – Informes de historial de vehículos con datos de la DGT"
+
+msgid "Nothing was sent: tick that you agree to send it."
+msgstr "No se ha enviado nada: marca que aceptas enviarlo."
+
+msgid "This is exactly what will be sent"
+msgstr "Esto es exactamente lo que se enviará"
+
+msgid "It goes to Info Coche (api.infocoche.net) with your site address, only once and only when you press Send. It has no keys and nothing about your customers: just your settings, the versions and the last errors as codes (which step failed and its error code). The log stays on your site; if we need it, download it and send it to us."
+msgstr "Va a Info Coche (api.infocoche.net) con la dirección de tu web, una sola vez y solo cuando pulses Enviar. No lleva claves ni nada de tus clientes: solo tus ajustes, las versiones y los últimos errores como códigos (qué paso falló y su código de error). El registro se queda en tu web; si lo necesitamos, descárgalo y nos lo mandas."
+
+msgid "I agree to send this to Info Coche"
+msgstr "Acepto enviar esto a Info Coche"
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "This report form is not active yet: connect your Info Coche account in Info Coche › Settings."
+msgstr "Este formulario de informes aún no está activo: conecta tu cuenta de Info Coche en Info Coche › Ajustes."
